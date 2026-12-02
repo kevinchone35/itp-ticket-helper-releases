@@ -2,7 +2,7 @@
   "version": "1.7.1",
   "minSupportedVersion": "1.7.0",
   "mandatory": false,
-  "notes": "到达付款页时记录演出、场次、座位和设备摘要。锁票截图默认上传，设置里可以关闭；担保制激活码不能关闭。选座按平台排号，不再把画面顶部当成舞台。区块对照改用封面和背景图的内容框对齐。",
+  "notes": "到达付款页时记录演出、场次、座位和设备摘要。选座按平台排号，不再把画面顶部当成舞台。区块对照改用封面和背景图的内容框对齐。",
   "crxUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.1/itp-ticket-helper.crx",
   "zipUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.1/itp-ticket-helper.zip",
   "publishedAt": "2026-12-02"
