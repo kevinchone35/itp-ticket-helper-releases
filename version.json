@@ -2,7 +2,7 @@
   "version": "1.7.2",
   "minSupportedVersion": "1.7.0",
   "mandatory": false,
-  "notes": "开始扫描时自动把窗口收到 1005×788，一次能看到多个区域。背景图未就绪时不再写入临时区名。面板挡住座位图时不会误点价位。画面外的座位也能点中。同一句扫描状态不再反复刷日志。窄屏购票改点底部固定栏。同一次锁票只上报一次担保记录。",
+  "notes": "开始扫描时自动把窗口收到 1005×788，一次能看到多个区域。背景图未就绪时不再写入临时区名。面板挡住座位图时不会误点价位。画面外的座位也能点中。同一句扫描状态不再反复刷日志。窄屏购票改点底部固定栏。",
   "crxUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.2/itp-ticket-helper.crx",
   "zipUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.2/itp-ticket-helper.zip",
   "publishedAt": "2026-12-08"
