@@ -1,9 +1,9 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "minSupportedVersion": "1.7.0",
   "mandatory": false,
-  "notes": "到达付款页时记录演出、场次、座位和设备摘要。选座按平台排号，不再把画面顶部当成舞台。区块对照改用封面和背景图的内容框对齐。",
-  "crxUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.1/itp-ticket-helper.crx",
-  "zipUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.1/itp-ticket-helper.zip",
-  "publishedAt": "2026-12-02"
+  "notes": "开始扫描时自动把窗口收到 1005×788，一次能看到多个区域。背景图未就绪时不再写入临时区名。面板挡住座位图时不会误点价位。画面外的座位也能点中。同一句扫描状态不再反复刷日志。窄屏购票改点底部固定栏。同一次锁票只上报一次担保记录。",
+  "crxUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.2/itp-ticket-helper.crx",
+  "zipUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.2/itp-ticket-helper.zip",
+  "publishedAt": "2026-12-08"
 }
