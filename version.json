@@ -2,8 +2,8 @@
   "version": "1.7.2",
   "minSupportedVersion": "1.7.0",
   "mandatory": false,
-  "notes": "开始扫描时自动把窗口收到 1005×788，一次能看到多个区域。背景图未就绪时不再写入临时区名。面板挡住座位图时不会误点价位。画面外的座位也能点中。同一句扫描状态不再反复刷日志。窄屏购票改点底部固定栏。",
+  "notes": "自动缩小浏览器窗口改为默认关闭，并标明试验阶段。勾选后，开始扫描会把窗口收到能一次扫描更多区域的尺寸。背景图未就绪时不再写入临时区名。面板挡住座位图时不会误点价位。画面外的座位也能点中。当前画面已有符合区域、价位和前排限制的座位时直接选座。离开价格页后不再继续改票数。选座页倒计时不再打断扫描间隔。进入下一步时面板不再被挪到左边。同一句扫描状态不再反复刷日志。窄屏购票改点底部固定栏，调试提示条把按钮顶上去之后仍按新位置点击。",
   "crxUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.2/itp-ticket-helper.crx",
   "zipUrl": "https://github.com/kevinchone35/itp-ticket-helper-releases/releases/download/v1.7.2/itp-ticket-helper.zip",
-  "publishedAt": "2026-12-08"
+  "publishedAt": "2026-12-09"
 }
